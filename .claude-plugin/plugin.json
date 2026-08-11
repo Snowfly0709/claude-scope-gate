@@ -1,0 +1,15 @@
+{
+  "name": "scope-gate",
+  "version": "0.1.0",
+  "description": "Asks whether a change is the right change, before it is built — the question code review, linters, and security review structurally cannot ask. Discovers a repository's real boundaries once, then explains scope and blast radius in language a non-architect can act on.",
+  "author": {
+    "name": "Zifeng Xiong"
+  },
+  "keywords": [
+    "scope",
+    "code-review",
+    "architecture",
+    "invariants",
+    "planning"
+  ]
+}
